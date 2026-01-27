@@ -1,0 +1,1 @@
+In this week's lab, I configured SNMP network monitoring.
