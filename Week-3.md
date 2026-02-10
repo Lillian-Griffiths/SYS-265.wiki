@@ -18,3 +18,6 @@ network:
         addresses:
           - 10.0.5.5
 ```
+Then run `netplan apply` to apply the network config.
+
+Additionally, you must add your sudo user to the sudo group rather than the wheel group.
