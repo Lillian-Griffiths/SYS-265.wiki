@@ -28,6 +28,6 @@ Some useful Docker commands are:
 
 `docker ps`, to show all running containers.
 
-`docker compose up', which uses a compose.yaml file to create and manage containers, networks, and options defined in the file.
+`docker compose up`, which uses a compose.yaml file to create and manage containers, networks, and options defined in the file.
 
  Note: When pasting a yaml file over ssh, vi doesn't process the indentation correctly. Make sure to use nano to solve this problem! (and to not have to use vi)
