@@ -2,6 +2,7 @@ This week, we discussed containerization, specifically using Docker.
 
 To set up Docker on my Ubuntu system, the system must first be given a valid network config. This is done via netplan, and is achieved by editing /etc/netplan/00-installer-config.yaml to include the following:
 
+```yaml
 network:
   version: 2
   renderer: networkd
@@ -16,3 +17,4 @@ network:
       nameservers:
         addresses:
           - 10.0.5.5
+```
