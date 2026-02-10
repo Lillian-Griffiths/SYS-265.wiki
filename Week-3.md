@@ -21,3 +21,13 @@ network:
 Then run `netplan apply` to apply the network config.
 
 Additionally, you must add your sudo user to the sudo group rather than the wheel group.
+
+Some useful Docker commands are:
+
+`docker run`, with the options `-p` to map ports and `-d` to run in the background when needed.
+
+`docker ps`, to show all running containers.
+
+`docker compose up', which uses a compose.yaml file to create and manage containers, networks, and options defined in the file.
+
+ Note: When pasting a yaml file over ssh, vi doesn't process the indentation correctly. Make sure to use nano to solve this problem! (and to not have to use vi)
