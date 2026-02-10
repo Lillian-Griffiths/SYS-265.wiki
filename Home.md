@@ -3,3 +3,5 @@ This is the Spring 2026 tech journal for SYS-265, taught by Joe Eastman. Each en
 [[Week 1]]
 
 [[Week 2]]
+
+[[Week 3]]
