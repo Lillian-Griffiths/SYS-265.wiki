@@ -7,3 +7,5 @@ This is the Spring 2026 tech journal for SYS-265, taught by Joe Eastman. Each en
 [[Week 3]]
 
 [[Week 4]]
+
+[[Ansible lab]]
