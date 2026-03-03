@@ -9,7 +9,7 @@ Some OUs may be "protected from accidental deletion. If this is the case, you ca
 
 To move objects to OUs, you can simply right click and select move, or drag and drop into the OU.
 
-Searching the event log via Powershell can also be useful, and can be done with the following commands:
+Searching the event log via Powershell can also be useful, and can be done with the following command:
 
 `Get-WinEvent -FilterHashTable @{LogName = 'xxx'; ID = xxx}`
 
